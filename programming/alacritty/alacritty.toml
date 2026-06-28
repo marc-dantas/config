@@ -3,6 +3,12 @@ normal = { family = "Iosevka", style = "Bold" }
 italic = { family = "Iosevka", style = "Italic" }
 size   = 22
 
+[mouse]
+hide_when_typing = true
+
+[window]
+startup_mode = "Maximized"
+
 [colors]
 cursor = { text = "#FFFFFF", cursor = "#EE1212" }
 [colors.primary]
