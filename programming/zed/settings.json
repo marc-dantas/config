@@ -7,17 +7,25 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
   "collaboration_panel": {
+    "dock": "left",
     "button": false
   },
   "notification_panel": {
     "button": false
   },
   "git_panel": {
+    "dock": "left",
     "sort_by_path": false,
     "button": false
   },
   "outline_panel": {
+    "dock": "left",
     "indent_size": 12.0,
     "file_icons": true,
     "button": true

@@ -1,12 +1,23 @@
 # This does not include the full .bashrc file for privacy reasons,
 # only contains the commmon settings.
 
-alias t="tmux new -t main" 
 alias c=clear
 alias x=exit
 alias q=exit
 alias l="ls -a"
+alias ll="ls -a -l"
+alias s="sudo"
 alias reboot="sudo systemctl reboot"
+alias exe="chmod +x"
+
+alias apti="sudo apt install"
+alias apts="apt search"
+alias snapi="sudo snap install"
+alias snaps="snap find"
+alias fpi="sudo flatpak install"
+alias fps="flatpak search"
+
+alias t="tmux new -t main" 
 alias ino="sudo arduino-cli"
 alias py="python3"
 
