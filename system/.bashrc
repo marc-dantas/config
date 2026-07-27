@@ -5,10 +5,11 @@ alias c=clear
 alias x=exit
 alias q=exit
 alias l="ls -a"
-alias ll="ls -a -l"
+alias ll="ls -a -h -l"
 alias s="sudo"
 alias reboot="sudo systemctl reboot"
 alias exe="chmod +x"
+alias m="micro"
 
 alias apti="sudo apt install"
 alias apts="apt search"
